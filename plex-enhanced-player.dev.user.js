@@ -16,7 +16,7 @@
 // @match        *://*.cinecat.eu/*
 // @match        *://movy.sx/*
 // @match        *://*.movy.sx/*
-// @require      file:///Users/sidbansidhar/Documents/Plex%20enhanced/plex-enhanced-player.user.js
+// @require      file:///Users/sidbansidhar/Documents/plex-enhanced/plex-enhanced-player.user.js
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
