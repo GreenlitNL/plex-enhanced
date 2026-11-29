@@ -1,3 +1,9 @@
+## [6.7.0](https://github.com/GreenlitNL/Plex-enhanced/releases/tag/v6.7.0) (2026-11-29)
+
+### Features
+
+* feat: add catflix.mov support
+
 ## [6.6.1](https://github.com/GreenlitNL/Plex-enhanced/releases/tag/v6.6.1) (2026-11-06)
 
 ### Bug Fixes
