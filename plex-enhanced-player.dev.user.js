@@ -16,6 +16,8 @@
 // @match        *://*.cinecat.eu/*
 // @match        *://movy.sx/*
 // @match        *://*.movy.sx/*
+// @match        *://catflix.mov/*
+// @match        *://*.catflix.mov/*
 // @require      file:///Users/sidbansidhar/Documents/plex-enhanced/plex-enhanced-player.user.js
 // @grant        none
 // @run-at       document-idle

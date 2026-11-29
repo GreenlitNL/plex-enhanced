@@ -16,6 +16,8 @@
 // @match        *://*.cinecat.eu/*
 // @match        *://movy.sx/*
 // @match        *://*.movy.sx/*
+// @match        *://catflix.mov/*
+// @match        *://*.catflix.mov/*
 // @updateURL    https://raw.githubusercontent.com/GreenlitNL/Plex-enhanced/main/plex-enhanced-player.user.js
 // @downloadURL  https://raw.githubusercontent.com/GreenlitNL/Plex-enhanced/main/plex-enhanced-player.user.js
 // @grant        none
